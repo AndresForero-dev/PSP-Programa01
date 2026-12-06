@@ -1,0 +1,7 @@
+C:\Users\USUARIO\OneDrive\Desktop\PROGRAMA 1\Media Aritmetica y Desviacion\Media Aritmetica y Desviacion\bin\Debug\Media Aritmetica y Desviacion.exe.config
+C:\Users\USUARIO\OneDrive\Desktop\PROGRAMA 1\Media Aritmetica y Desviacion\Media Aritmetica y Desviacion\bin\Debug\Media Aritmetica y Desviacion.exe
+C:\Users\USUARIO\OneDrive\Desktop\PROGRAMA 1\Media Aritmetica y Desviacion\Media Aritmetica y Desviacion\bin\Debug\Media Aritmetica y Desviacion.pdb
+C:\Users\USUARIO\OneDrive\Desktop\PROGRAMA 1\Media Aritmetica y Desviacion\Media Aritmetica y Desviacion\obj\Debug\Media Aritmetica y Desviacion.csproj.AssemblyReference.cache
+C:\Users\USUARIO\OneDrive\Desktop\PROGRAMA 1\Media Aritmetica y Desviacion\Media Aritmetica y Desviacion\obj\Debug\Media Aritmetica y Desviacion.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\OneDrive\Desktop\PROGRAMA 1\Media Aritmetica y Desviacion\Media Aritmetica y Desviacion\obj\Debug\Media Aritmetica y Desviacion.exe
+C:\Users\USUARIO\OneDrive\Desktop\PROGRAMA 1\Media Aritmetica y Desviacion\Media Aritmetica y Desviacion\obj\Debug\Media Aritmetica y Desviacion.pdb
