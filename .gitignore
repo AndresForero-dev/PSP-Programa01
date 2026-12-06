@@ -1,0 +1,6 @@
+# Archivos temporales de Word
+~$*.docx
+~$*.doc
+
+# Cache interno de Visual Studio
+.vs/
